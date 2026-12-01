@@ -54,7 +54,7 @@ We strongly encourage a careful reading of the below and our [codebook](codebook
 *Source:*  
 
 ### Delaware
-*Added:* 2026-12-01
+*Added:* 2026-12-01  
 *Source:* [Delaware Department of Elections](https://elections.delaware.gov/results/enr/GE2026.html?group=Election+District&filter=)
 
 ### District of Columbia
