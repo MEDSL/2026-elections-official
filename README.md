@@ -206,8 +206,8 @@ We strongly encourage a careful reading of the below and our [codebook](codebook
 *Source:*  
 
 ### Vermont
-*Added:*  
-*Source:*  
+*Added:* 2026-12-01   
+*Source:* [Vermont Secretary of States](https://electionresults.vermont.gov/)
 
 ### Virginia
 *Added:*  
