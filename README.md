@@ -170,8 +170,8 @@ We strongly encourage a careful reading of the below and our [codebook](codebook
 *Source:*  
 
 ### Oklahoma
-*Added:*  
-*Source:*  
+*Added:*  2026-12-01  
+*Source:*  [Oklahoma State Election Board](https://results.okelections.gov/OKER/?elecDate=20261103)
 
 ### Oregon
 *Added:*  
