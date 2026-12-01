@@ -226,8 +226,8 @@ We strongly encourage a careful reading of the below and our [codebook](codebook
 *Source:*  
 
 ### Wyoming
-*Added:*  
-*Source:*  
+*Added:*  2026-12-01  
+*Source:* [Wyoming Secretary of State](https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx)
 
 ---
 
