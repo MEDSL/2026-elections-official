@@ -1,12 +1,12 @@
 # 2026-elections-official
 
-This is the MIT Election Data + Science Lab repository for precinct-level election returns from the 2026 General Election in the United States. A Harvard Dataverse collection for the 2026 precinct data will be linked here when available.
+This is the MIT Election Data + Science Lab repository for precinct-level election returns from the 2026 General Election in the United States.
 
 If you notice any issues in our results, please open an issue in this repository. **We ask that you triple check that potential issues exist in the repository's data and are not an artifact of the way that you are processing the data.**
 
 ## Contributors
 
-These data are the culmination of a multi-year effort by a team of MEDSL research staff as well as MIT graduate and undergraduate students. Contributors to the 2026 release will be listed here.
+These data are the culmination of a multi-year effort by a team of MEDSL research staff as well as MIT graduate and undergraduate students. Contributors to the 2026 release will be listed here. We thank the following people for their contributions to the 2026 release: Charles Stewart III, Honor Durham, Mason Reece, Rachel Wright. We also thank Arianna Conte, Claire DeSoi, Sean Greene, and Jason Rhode for their support as MEDSL staff.
 
 ## Usage
 ### Methods and accuracy
