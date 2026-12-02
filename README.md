@@ -74,8 +74,8 @@ We strongly encourage a careful reading of the below and our [codebook](codebook
 *Source:*  
 
 ### Idaho
-*Added:*  
-*Source:*  
+*Added:*  2026-12-02  
+*Source:*  [Idaho Secretary of State](https://results.voteidaho.gov/results/public/id/elections/nov2026)
 
 ### Illinois
 *Added:*  
