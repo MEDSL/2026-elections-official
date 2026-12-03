@@ -98,8 +98,8 @@ We strongly encourage a careful reading of the below and our [codebook](codebook
 *Source:*  
 
 ### Louisiana
-*Added:*  
-*Source:*  
+*Added:*  2026-12-03  
+*Source:*  [Louisiana Secretary of State](https://voterportal.sos.la.gov/graphical)
 
 ### Maine
 *Added:*  
