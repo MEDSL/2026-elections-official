@@ -186,8 +186,8 @@ We strongly encourage a careful reading of the below and our [codebook](codebook
 *Source:*  
 
 ### South Carolina
-*Added:*  
-*Source:*  
+*Added:*  2026-12-03   
+*Source:*  [South Carolina State Election Commission](https://www.enr-scvotes.org/SC/127300/web.345435/#/summary)
 
 ### South Dakota
 *Added:*  
