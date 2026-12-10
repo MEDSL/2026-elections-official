@@ -150,7 +150,7 @@ We strongly encourage a careful reading of the below and our [codebook](codebook
 *Source:*  
 
 ### New Mexico
-*Added:* 2026-12-10
+*Added:* 2026-12-10  
 *Source:* [New Mexico Secretary of State](https://electionresults.sos.nm.gov/)
 
 ### New York
